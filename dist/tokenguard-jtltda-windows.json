@@ -1,0 +1,27 @@
+{
+  "product": "tokenguard-jtltda-windows",
+  "version": "1.1.0",
+  "pub_date": "2026-12-01",
+  "title": "TokenGuard JTLTDA 1.1.0 (windows)",
+  "changelog": [
+    "TokenGuard JTLTDA 1.1.0 para windows"
+  ],
+  "sha256": "9fd5a7443591cb91ebe54c0a3fbf9b2bb8fea688b50792dd41e5cc95af96c623",
+  "size_bytes": 80879616,
+  "mandatory": false,
+  "files": [
+    {
+      "name": "TokenGuard.exe",
+      "sha256": "9fd5a7443591cb91ebe54c0a3fbf9b2bb8fea688b50792dd41e5cc95af96c623",
+      "size": 80879616
+    },
+    {
+      "name": "TokenGuardCLI.exe",
+      "sha256": "2287f2479fed0c175c65426b0e11dc352766278e388d6d933f70e20fb15ade85",
+      "size": 20586496
+    }
+  ],
+  "installer": "https://github.com/JTLTDA/updates/releases/download/tokenguard-jtltda-windows-v1.1.0/TokenGuard.exe",
+  "release_tag": "tokenguard-jtltda-windows-v1.1.0",
+  "release_url": "https://github.com/JTLTDA/updates/releases/tag/tokenguard-jtltda-windows-v1.1.0"
+}
