@@ -1,20 +1,16 @@
 {
   "product": "game-pro-fps",
-  "version": "3.0.0",
-  "pub_date": "2026-12-04",
-  "title": "v3.0.0 — Modo Focar + Benchmark + Auto-update",
+  "version": "3.0.0+1",
+  "pub_date": "3.0.0",
+  "title": "fix",
   "changelog": [
-    "feat: novo modo Apenas Focar (não muda nada, só mostra FPS)",
-    "feat: Benchmark 2 min com relatório completo (.txt + gráfico PNG)",
-    "feat: atalhos completos no overlay FPS (Foco, Cancelar, Benchmark)",
-    "feat: auto-update embutido no launcher",
-    "fix: Mostrar na bandeja quando minimizado (showNormal + raise_)",
-    "fix: MAC address removido do fingerprint (licença mais estável)",
-    "feat: botão Abrir pasta dos benchmarks (launcher + overlay master)",
-    "feat: novo modo Apenas Focar na bandeja"
+    "fix"
   ],
-  "installer": "https://github.com/JTLTDA/updates/releases/download/game-pro-fps-v3.0.0/GameProFPS_JTLTDA_Setup_v3.0.0.exe",
-  "sha256": "e3cec48115491140edbd7fbc1f3037d72d22a18540e516187d2c9921dc7c12d1",
-  "size_bytes": 33068630,
-  "mandatory": false
+  "installer": "https://github.com/JTLTDA/updates/releases/download/game-pro-fps-v3.0.0+1/GameProFPS_JTLTDA_Setup_v3.0.0.exe",
+  "sha256": "2965ee5ddc46eb895b44da03a2aa56cdb8878ee68ed1424d027d3fd6424ec638",
+  "size_bytes": 36730920,
+  "mandatory": false,
+  "versions": {
+    "3.0.0": "game-pro-fps-v3.0.0+1"
+  }
 }
