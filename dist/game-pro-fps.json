@@ -1,16 +1,16 @@
 {
   "product": "game-pro-fps",
-  "version": "3.0.0+5",
+  "version": "3.0.0+6",
   "pub_date": "2026-12-08",
-  "title": "fix 5",
+  "title": "fix 6",
   "changelog": [
-    "fix 5"
+    "fix 6"
   ],
-  "installer": "https://github.com/JTLTDA/updates/releases/download/game-pro-fps-v3.0.0+5/GameProFPS_JTLTDA_Setup_v3.0.0.exe",
+  "installer": "https://github.com/JTLTDA/updates/releases/download/game-pro-fps-v3.0.0+6/GameProFPS_JTLTDA_Setup_v3.0.0.exe",
   "sha256": "79cdd6894ab408e7c2335c06f69f18a860d76de61286083d00645befa14fea28",
   "size_bytes": 36919883,
   "mandatory": false,
   "versions": {
-    "3.0.0": "game-pro-fps-v3.0.0+5"
+    "3.0.0": "game-pro-fps-v3.0.0+6"
   }
 }
