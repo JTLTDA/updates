@@ -9,10 +9,11 @@
     "Tamanho do texto do overlay ajustável em 3 níveis (pequeno/normal/grande) para 1920x1080.",
     "Instalador: setup do plugin OBS chamado do jeito certo (/VERYSILENT) e parâmetro opcional /OBSDIR= para instalação silenciosa.",
     "Auto-revisão: limite de tamanho e URL http/https no feed/download, lock no update, fila de relatórios com nome único, ids do chat continuam após reiniciar.",
-    "OBS automático: o botão do painel acha o OBS sozinho (plugin compatível na porta 4444 ou WebSocket nativo na 4455), cria a Fonte de Navegador na cena aberta apontando para a porta do painel e permite remover a fonte do OBS."
+    "OBS automático: o botão do painel acha o OBS sozinho (plugin compatível na porta 4444 ou WebSocket nativo na 4455), cria a Fonte de Navegador na cena aberta apontando para a porta do painel e permite remover a fonte do OBS.",
+    "Seguranca: o segredo local da licenca saiu do codigo e passou a ser lido so do ambiente (CLM_ANTI_COPY_SECRET). Sem a variavel, o app abre normal e a checagem local e desligada, mantendo a validacao online."
   ],
   "installer": "https://github.com/JTLTDA/updates/releases/download/chat-live-monitor-v1.4.0/ChatLiveMonitor_Instalador_v1.4.0.exe",
-  "sha256": "82d9db6b4b0cc3b26d29b9ac3c4f794b349d58615edad30242521de56b7c7466",
-  "size_bytes": 474604781,
+  "sha256": "973141dfd24efae2fc5a5cf3b806ccf28f3cb6a577dd81325b621202cad299b9",
+  "size_bytes": 474605066,
   "mandatory": false
 }
