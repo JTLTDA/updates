@@ -8,10 +8,11 @@
     "Histórico completo do chat gravado em disco (%APPDATA%\\ChatLiveMonitor\\historico) e export lendo o histórico inteiro, não só a janela de 120.",
     "Tamanho do texto do overlay ajustável em 3 níveis (pequeno/normal/grande) para 1920x1080.",
     "Instalador: setup do plugin OBS chamado do jeito certo (/VERYSILENT) e parâmetro opcional /OBSDIR= para instalação silenciosa.",
-    "Auto-revisão: limite de tamanho e URL http/https no feed/download, lock no update, fila de relatórios com nome único, ids do chat continuam após reiniciar."
+    "Auto-revisão: limite de tamanho e URL http/https no feed/download, lock no update, fila de relatórios com nome único, ids do chat continuam após reiniciar.",
+    "OBS automático: o botão do painel acha o OBS sozinho (plugin compatível na porta 4444 ou WebSocket nativo na 4455), cria a Fonte de Navegador na cena aberta apontando para a porta do painel e permite remover a fonte do OBS."
   ],
   "installer": "https://github.com/JTLTDA/updates/releases/download/chat-live-monitor-v1.4.0/ChatLiveMonitor_Instalador_v1.4.0.exe",
-  "sha256": "f3367073be7253b0531bdd57f7ebadef6e03362ffc8fd24775b6e88d23609a8e",
-  "size_bytes": 474579950,
+  "sha256": "82d9db6b4b0cc3b26d29b9ac3c4f794b349d58615edad30242521de56b7c7466",
+  "size_bytes": 474604781,
   "mandatory": false
 }
