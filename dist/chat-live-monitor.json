@@ -1,20 +1,17 @@
 {
   "product": "chat-live-monitor",
-  "version": "1.4.0",
+  "version": "1.0.0",
   "pub_date": "2026-12-28",
-  "title": "v1.4.0 — ChatLiveMonitor JTLTDA",
+  "title": "v1.0.0 — ChatLiveMonitor JTLTDA",
   "changelog": [
-    "Filtros, busca e exportação CSV/JSON no painel (por autor/palavra, origem, Super Chat, assinantes/membros).",
-    "Histórico completo do chat gravado em disco (%APPDATA%\\ChatLiveMonitor\\historico) e export lendo o histórico inteiro, não só a janela de 120.",
-    "Tamanho do texto do overlay ajustável em 3 níveis (pequeno/normal/grande) para 1920x1080.",
-    "Instalador: setup do plugin OBS chamado do jeito certo (/VERYSILENT) e parâmetro opcional /OBSDIR= para instalação silenciosa.",
-    "Auto-revisão: limite de tamanho e URL http/https no feed/download, lock no update, fila de relatórios com nome único, ids do chat continuam após reiniciar.",
-    "OBS automático: o botão do painel acha o OBS sozinho (plugin compatível na porta 4444 ou WebSocket nativo na 4455), cria a Fonte de Navegador na cena aberta apontando para a porta do painel e permite remover a fonte do OBS.",
-    "Seguranca: o segredo local da licenca saiu do codigo e passou a ser lido so do ambiente (CLM_ANTI_COPY_SECRET). Sem a variavel, o app abre normal e a checagem local e desligada, mantendo a validacao online.",
-    "Correcoes da revisao de aceite: ids do chat continuam depois de reiniciar (export nao perde mensagens novas), busca e filtro do painel usam o historico completo, CSV protegido contra formulas do Excel e instalacao do update ja baixado sem erro."
+    "Nova versao base 1.0.0 do ChatLiveMonitor JTLTDA",
+    "Painel de licencas do desenvolvedor saiu do app e virou arquivo externo (uso so do desenvolvedor)",
+    "Organizacao das pastas: arquivos de desenvolvedor separados do que vai para o cliente",
+    "Modelo de atualizacao e correcao: versao nova (1.1.0) ou correcao da mesma versao (1.0.0+1, 1.0.0+2...)",
+    "Ajustes de estabilidade, busca no historico, exportacao CSV segura e OBS automatico"
   ],
-  "installer": "https://github.com/JTLTDA/updates/releases/download/chat-live-monitor-v1.4.0/ChatLiveMonitor_Instalador_v1.4.0.exe",
-  "sha256": "aab8833411641fae5425101f0853e2315b369dbb026c71e56701ef94cf2f1eb9",
-  "size_bytes": 474606565,
+  "installer": "https://github.com/JTLTDA/updates/releases/download/chat-live-monitor-v1.0.0/ChatLiveMonitor_Instalador_v1.0.0.exe",
+  "sha256": "fe7fd7dba8be86cfe29319a28a70bf87a23ff40ae17c8f52bc14c07309b931d7",
+  "size_bytes": 474608101,
   "mandatory": false
 }
